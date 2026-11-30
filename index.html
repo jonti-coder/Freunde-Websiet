@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unsere Website</title>
+    <style>
+        /* Ganz einfaches Anfänger-Design */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .haupt-box {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border: 1px solid #cccccc;
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: #0066cc;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        /* Einfaches Menü zum Wechseln der Seiten */
+        .menue {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .menue a {
+            text-decoration: none;
+            color: #0066cc;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        /* Eine Trennlinie zwischen den Abschnitten */
+        .linie {
+            border-top: 1px solid #eeeeee;
+            margin: 20px 0;
+        }
+
+        /* Einfache Eingabefelder und Buttons */
+        input[type="date"] {
+            padding: 8px;
+            font-size: 16px;
+            margin-top: 5px;
+            display: block;
+        }
+
+        .abstimmung-option {
+            margin: 10px 0;
+        }
+
+        button {
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #004499;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #999999;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="footer">
+        <p>&copy; 2026 Unsere Website. Made by Jonas</p>
+    </div>
+
+
+    <div class="haupt-box">
+        <div class="menue">
+            <a href="index.html">Home</a> | 
+            <a href="album.html">Album</a>
+        </div>
+
+        <h1>Unsere Website</h1>
+        <p>Willkommen auf unserer Website!</p>
+
+        <div class="linie"></div>
+
+        <h2>Nächstes Treffen</h2>
+        <p>Wann treffen wir uns wieder? Trage das Datum hier ein.</p>
+        <input type="date">
+
+        <div class="linie"></div>
+
+        <h2>Abstimmung</h2>
+        <p>Stimme hier ab, wenn du kannst:</p>
+        
+        <div class="abstimmung-option">
+            <input type="radio" name="antwort" id="yes">
+            <label for="yes">Ja bin dabei</label>
+        </div>
+        
+        <div class="abstimmung-option">
+            <input type="radio" name="antwort" id="maybe">
+            <label for="maybe">Vielleicht</label>
+        </div>
+        
+        <div class="abstimmung-option">
+            <input type="radio" name="antwort" id="no">
+            <label for="no">Nein</label>
+        </div>
+
+        <br>
+        <button type="button">Abstimmen</button>
+    </div>
+
+</body>
+</html>
